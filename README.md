@@ -1,3 +1,6 @@
+> **This project is archived.** It continues as [Nebula PHP Profiler](https://github.com/blackmorth/nebula-php-profiler),
+> which gathers FlowNebula and the earlier Nebula prototype into one maintained profiler.
+
 # FlowNebula
 
 Local PHP profiler that generates call graphs (time + memory), with a D3 viewer.
@@ -380,4 +383,4 @@ Une fois la capture validée, FlowNebula pourra évoluer vers :
 * flamegraph
 * visualisation temps réel
 
-À ce stade, tu disposes déjà d’un **profiler PHP local fonctionnel**.
+À ce stade, tu disposes déjà d’un **profiler PHP local fonctionnel**.
